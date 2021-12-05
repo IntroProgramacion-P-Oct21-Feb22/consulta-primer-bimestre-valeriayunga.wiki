@@ -59,7 +59,7 @@ Y a la hora de usar "print" debemos usar paréntesis.
 ## Instalación de Python.
 
 1. Primero debemos ingresar al siguiente enlace https://www.python.org/downloads/release/python-3100/ ,  el cual nos llevará a la página oficial Python
-![](https://github.com/valeriayunga/ejercicios_dia_uml/blob/main/image.png)
+![](https://github.com/valeriayunga/ejercicios_dia_uml/blob/main/Captura%20de%20pantalla%202021-12-05%20080900.png)
 
 2. Luego demos bajar en la página hasta encontrar el título “Archivos”, y dirigirnos a la ultima opción llamada “Instalador de Windows (64 bits)” y le damos click.
 ![](https://github.com/valeriayunga/ejercicios_dia_uml/blob/main/Captura%20de%20pantalla%202021-12-04%20225327.png)
@@ -135,6 +135,17 @@ Y a la hora de usar "print" debemos usar paréntesis.
 12. Ahora ya estaría intalado PyCharm y nos de la opcion empezar un nuevo proyecto.
 
 ![](https://github.com/valeriayunga/ejercicios_dia_uml/blob/main/Captura%20de%20pantalla%202021-12-05%20005737.png)
+
+# Bibliografía.
+SICMA21. _Python: qué es, para qué sirve y cómo se programa_. aula21 centro de formación técina pra la industria. Recuperado de https://www.cursosaula21.com/que-es-python/
+
+Develoteca. _¿Qué es PYTHON y para qué SIRVE?_.Recuperado de https://www.youtube.com/watch?v=lc5JJTQa4r8
+
+UTEC - CS. (23 abril del 2020). _TUTORIAL: ¿Cómo instalar Python + Pycharm Professional (student license) en Windows 10?_. Recuperado de https://www.youtube.com/watch?v=VnnJ7ib7_II&t=612s
+
+
+Alex Roel Code. (28 de agosto del 2020). _🔴 CÓMO Descargar e Instalar Python3 en su ÚLTIMA VERSIÓN 👉 en Windows 10_. Recuperado de https://www.youtube.com/watch?v=ZetPyehMdcE&t=276s
+
 
 
 
